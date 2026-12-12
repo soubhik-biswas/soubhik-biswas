@@ -1,6 +1,6 @@
 <!-- hero:start -->
 
-<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/hero.svg?v=aa3784d0c48b"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/hero-mobile.svg?v=d89898195be5" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/hero.svg?v=aa3784d0c48b" width="100%" alt="Soubhik Biswas, Lead Frontend Engineer at Deccan AI. A design-tool view of the name with an inspect panel listing team, focus, location and stack, and a bar chart of GitHub contributions over the latest 13 weeks." /></picture></a>
+<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/hero.svg?v=dc056137d967"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/hero-mobile.svg?v=29fbc40c12df" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/hero.svg?v=dc056137d967" width="100%" alt="Soubhik Biswas, Lead Frontend Engineer at Deccan AI. A design-tool view of the name with an inspect panel listing team, focus, location and stack, and a bar chart of GitHub contributions over the latest 13 weeks." /></picture></a>
 
 <!-- hero:end -->
 
@@ -27,8 +27,8 @@ Six things I have designed and built. Each card opens the product.
 
 <!-- pulse:start -->
 
-<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/pulse.svg?v=279a05b5ec29"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/pulse-mobile.svg?v=f98daff7257c" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/pulse.svg?v=279a05b5ec29" width="100%" alt="Engineering pulse. Four totals for the past 12 months, a bar chart of daily contributions over the latest 13 weeks with a 7-day average, and a comparison of the latest two 30-day periods." /></picture></a>
-<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/rhythm.svg?v=fa78735586e6"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/rhythm-mobile.svg?v=8545ee367099" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/rhythm.svg?v=fa78735586e6" width="100%" alt="Weekly rhythm and commit cadence. A bubble chart of contributions by weekday across 13 weeks, and a bar chart of commits per week on public default branches." /></picture></a>
+<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/pulse.svg?v=31329cadc349"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/pulse-mobile.svg?v=dde6118997f4" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/pulse.svg?v=31329cadc349" width="100%" alt="Engineering pulse. Four totals for the past 12 months, a bar chart of daily contributions over the latest 13 weeks with a 7-day average, and a comparison of the latest two 30-day periods." /></picture></a>
+<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/rhythm.svg?v=9e6ac6e91866"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/rhythm-mobile.svg?v=81860082d4aa" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/rhythm.svg?v=9e6ac6e91866" width="100%" alt="Weekly rhythm and commit cadence. A bubble chart of contributions by weekday across 13 weeks, and a bar chart of commits per week on public default branches." /></picture></a>
 
 <!-- pulse:end -->
 
@@ -40,13 +40,13 @@ Contribution and repository data refresh every day. Open any chart to hover over
 
 <!-- months:start -->
 
-<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/months.svg?v=9e6e1c7bef87"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/months-mobile.svg?v=6d41d2b2e36e" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/months.svg?v=9e6e1c7bef87" width="100%" alt="Bar chart of contributions in each month of the calendar." /></picture></a>
+<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/months.svg?v=fe4758568b8c"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/months-mobile.svg?v=ec156c96a0aa" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/months.svg?v=fe4758568b8c" width="100%" alt="Bar chart of contributions in each month of the calendar." /></picture></a>
 
 | Month | Contributions | Active days | Commits | Lines added | Lines removed |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| December 2026 | 336 | 11 | — | — | — |
-| November 2026 | 4,441 | 30 | — | — | — |
-| October 2026 | 1,409 | 13 | 342 | 485,937 | 188,173 |
+| December 2026 | 393 | 12 | — | — | — |
+| November 2026 | 4,447 | 30 | — | — | — |
+| October 2026 | 1,412 | 13 | 342 | 485,937 | 188,173 |
 | September 2026 | 435 | 8 | 424 | 669,447 | 366,006 |
 | August 2026 | 0 | 0 | 0 | 0 | 0 |
 | July 2026 | 0 | 0 | 0 | 0 | 0 |
@@ -70,10 +70,10 @@ Contribution and repository data refresh every day. Open any chart to hover over
 
 | Public GitHub activity | Contributions | Active days |
 | --- | ---: | ---: |
-| 2026-11-12 to 2026-12-11 | **3,742** | **30 / 30** |
-| 2026-10-13 to 2026-11-11 | 2,442 | 23 / 30 |
+| 2026-11-13 to 2026-12-12 | **2,843** | **30 / 30** |
+| 2026-10-14 to 2026-11-12 | 3,407 | 24 / 30 |
 
-**6,714** contributions across the calendar, **73** active days, **52**-day longest streak.
+**6,780** contributions across the calendar, **74** active days, **53**-day longest streak.
 
 <!-- activity-data:end -->
 
@@ -82,7 +82,7 @@ Contribution and repository data refresh every day. Open any chart to hover over
 Days with no contributions are left out. Commit and line counts cover the default branches of 9 owned public repositories from 2025-11-09 through 2026-11-12 (UTC). A dash marks dates outside that snapshot.
 
 <details open>
-<summary>December 2026: 336 contributions</summary>
+<summary>December 2026: 393 contributions</summary>
 
 | Date | Contributions | Commits | Lines added | Lines removed |
 | --- | ---: | ---: | ---: | ---: |
@@ -90,18 +90,19 @@ Days with no contributions are left out. Commit and line counts cover the defaul
 | Dec 2 | 1 | — | — | — |
 | Dec 3 | 79 | — | — | — |
 | Dec 4 | 127 | — | — | — |
-| Dec 5 | 122 | — | — | — |
+| Dec 5 | 131 | — | — | — |
 | Dec 6 | 1 | — | — | — |
 | Dec 7 | 1 | — | — | — |
 | Dec 8 | 1 | — | — | — |
 | Dec 9 | 1 | — | — | — |
 | Dec 10 | 1 | — | — | — |
-| Dec 11 | 1 | — | — | — |
+| Dec 11 | 2 | — | — | — |
+| Dec 12 | 47 | — | — | — |
 
 </details>
 
 <details>
-<summary>November 2026: 4,441 contributions</summary>
+<summary>November 2026: 4,447 contributions</summary>
 
 | Date | Contributions | Commits | Lines added | Lines removed |
 | --- | ---: | ---: | ---: | ---: |
@@ -118,7 +119,7 @@ Days with no contributions are left out. Commit and line counts cover the defaul
 | Nov 11 | 10 | 1 | 17 | 12 |
 | Nov 12 | 962 | 37 | 9,331 | 229,876 |
 | Nov 13 | 56 | — | — | — |
-| Nov 14 | 1 | — | — | — |
+| Nov 14 | 7 | — | — | — |
 | Nov 15 | 1 | — | — | — |
 | Nov 16 | 1 | — | — | — |
 | Nov 17 | 1 | — | — | — |
@@ -139,7 +140,7 @@ Days with no contributions are left out. Commit and line counts cover the defaul
 </details>
 
 <details>
-<summary>October 2026: 1,409 contributions</summary>
+<summary>October 2026: 1,412 contributions</summary>
 
 | Date | Contributions | Commits | Lines added | Lines removed |
 | --- | ---: | ---: | ---: | ---: |
@@ -148,7 +149,7 @@ Days with no contributions are left out. Commit and line counts cover the defaul
 | Oct 21 | 55 | 7 | 249 | 77 |
 | Oct 22 | 75 | 28 | 18,180 | 1,110 |
 | Oct 23 | 116 | 18 | 4,237 | 3,851 |
-| Oct 24 | 188 | 0 | 0 | 0 |
+| Oct 24 | 191 | 0 | 0 | 0 |
 | Oct 25 | 262 | 0 | 0 | 0 |
 | Oct 26 | 22 | 0 | 0 | 0 |
 | Oct 27 | 1 | 0 | 0 | 0 |
@@ -218,7 +219,7 @@ Days with no contributions are left out. Commit and line counts cover the defaul
 
 <!-- codebase:start -->
 
-<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/codebase.svg?v=0b3ff409d38c"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/codebase-mobile.svg?v=dc1ec7ff7345" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/codebase.svg?v=0b3ff409d38c" width="100%" alt="Code across public repositories. A treemap of repositories sized by code bytes, language shares, and a dot for every owned repository." /></picture></a>
+<a href="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/codebase.svg?v=abbeaa162923"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/codebase-mobile.svg?v=4acf1e91c694" /><img src="https://raw.githubusercontent.com/soubhik-biswas/soubhik-biswas/main/panels/codebase.svg?v=abbeaa162923" width="100%" alt="Code across public repositories. A treemap of repositories sized by code bytes, language shares, and a dot for every owned repository." /></picture></a>
 
 <!-- codebase:end -->
 
