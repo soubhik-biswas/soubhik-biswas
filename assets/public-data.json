@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "source": "https://github.com/soubhik-biswas",
   "repos": [
     {
@@ -123,41 +123,6 @@
     "Python": 104237
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "level": 0,
@@ -1976,8 +1941,13 @@
     {
       "date": "2026-12-12",
       "level": 1,
-      "count": 47
+      "count": 82
+    },
+    {
+      "date": "2026-12-13",
+      "level": 0,
+      "count": 0
     }
   ],
-  "contributions": 6780
+  "contributions": 6815
 }
